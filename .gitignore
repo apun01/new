@@ -1,0 +1,99 @@
+# Binaries
+goondvr
+goondvr.exe
+chaturbate-dvr
+bin/
+*.exe
+
+# Local build output
+.build/
+
+# Videos and recordings
+videos/*
+!videos/.gitkeep
+*.mp4
+*.mkv
+*.flv
+*.ts
+
+# Configuration (contains sensitive data)
+conf/*
+!conf/.gitkeep
+!conf/channels.json
+settings.json
+
+# Database files
+database/*
+!database/.gitkeep
+!database/recordings.json
+
+# AWS secrets and keys
+aws-secrets/
+*.pem
+*.key
+storage-key.txt
+
+# Logs
+*.log
+run_logs.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Node modules (if any)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# Go
+*.test
+*.out
+vendor/
+
+# AWS Secrets - NEVER commit these!
+aws-secrets/*.pem
+*.pem
+*.key
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+run_logs.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+deploy.tar.gz
+
+# Note: database/ is NOT ignored here — see "Database files" section above
+# (only database/* with !recordings.json exceptions)
